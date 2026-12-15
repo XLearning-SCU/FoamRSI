@@ -30,7 +30,7 @@ Follow the [preparation guide](code/prepare.md) to install dependencies, pull th
 
 ## 🧰 Harness
 
-During evaluation, we keep the [general skill](harness/policy/skills/general.md), [12 domain skills](harness/policy/skills/index.md) and [seven evolved tools](harness/policy/tools/) fixed throughout task execution. We extend mini-SWE-agent to support these tools alongside its existing Bash interface. For example, in a lid-driven cavity simulation, the agent can use `set_dictionary_value` to update the lid velocity in `0/U`, run the solver through Bash and use `check_solver_status` to verify that the solver reached the requested end time. We used GPT-6.2-Astra to organize the instructions and tool code for readability.
+During evaluation, we keep the [general skill](harness/policy/skills/general.md), [domain skills](harness/policy/skills/index.md), and [evolved tools](harness/policy/tools/) fixed throughout task execution. We extend mini-SWE-agent to support these tools alongside its existing Bash interface. For example, in a lid-driven cavity simulation, the agent can use `set_dictionary_value` to update the lid velocity in `0/U`, run the solver through Bash and use `check_solver_status` to verify that the solver reached the requested end time. We used GPT-6.2-Astra to organize the instructions and tool code for readability.
 
 <a id="evaluation"></a>
 

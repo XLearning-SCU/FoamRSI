@@ -51,7 +51,9 @@ Install [Claude Code](https://code.claude.com/docs/en/setup) and configure `code
 - Set `generation_api_key` and the provider model IDs and endpoints in `generation_routes.models`.
 - Set `theta.base_url` and `theta.api_key` for Qwen3-Embedding-0.6B.
 
-Training and evolution use [33 tasks](data/evolution_ids.json) from FoamBench. Skip the reference command if you already prepared all 110 tasks.
+For evolution, the 36 carefully curated tasks used in the paper are reserved for ongoing research. As an alternative, we provide a subset of [33 tasks](data/evolution_ids.json) from the FoamBench evaluation set to facilitate experimentation with the evolution pipeline.
+
+Skip the reference command if you already prepared all 110 tasks.
 
 ```bash
 export RSI_CC_BINARY="$(command -v claude)"
