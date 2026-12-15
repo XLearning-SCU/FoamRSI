@@ -1,0 +1,9 @@
+{
+  "source": "ALE/release/ALE/run_distill",
+  "files": {
+    "gateway/responses_chat_bridge.py": "47d757a99a409f4bbd17239dabac87734d86498d22380f13b044b42b3791856d",
+    "ale_distill/openai_export.py": "eaefa212133d06e93c601faeff8755681bb77bc11638ce5a875b55dd1bd5f9ba",
+    "gateway/glink_gateway.py": "b04ec7d63a9a2a7149b7505edd61bb51c8f15a5db5a3e5cfe912fd73697190f5"
+  },
+  "changes": "Copied bridge with local imports; extracted conversion helpers and SSE aggregator. Native Codex binary is unchanged."
+}

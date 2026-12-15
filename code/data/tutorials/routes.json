@@ -1,0 +1,102 @@
+{
+  "source": "release_0907/skills/specialists.yaml; routing metadata only, no mutation maps or skills",
+  "families": {
+    "BernardCells": {
+      "patterns": [
+        "\\bBernard Cell",
+        "\\bB[e\u00e9]nard Cell",
+        "\\bbuoyantFoam\\b"
+      ],
+      "tutorial_dir": "primary/BernardCells",
+      "tutorial_case_id": "heatTransfer/None/buoyantFoam/BernardCells"
+    },
+    "Cavity": {
+      "patterns": [
+        "lid[- ]driven cavity",
+        "\\bcavity flow"
+      ],
+      "tutorial_dir": "primary/Cavity",
+      "tutorial_case_id": "incompressible/RAS/pisoFoam/cavity"
+    },
+    "Cylinder": {
+      "patterns": [
+        "offset ?cylinder",
+        "Cross[- ]Power[- ]Law"
+      ],
+      "tutorial_dir": "primary/Cylinder",
+      "tutorial_case_id": "incompressible/laminar/pimpleFoam/offsetCylinder"
+    },
+    "counterFlowFlame2D": {
+      "patterns": [
+        "counter ?flow flame",
+        "\\breactingFoam\\b"
+      ],
+      "tutorial_dir": "primary/counterFlowFlame2D",
+      "tutorial_case_id": "combustion/laminar/reactingFoam/counterFlowFlame2D"
+    },
+    "damBreakWithObstacle": {
+      "patterns": [
+        "dam break",
+        "damBreak",
+        "\\binterFoam\\b"
+      ],
+      "tutorial_dir": "primary/damBreakWithObstacle",
+      "tutorial_case_id": "multiphase/laminar/interFoam/damBreakWithObstacle"
+    },
+    "forwardStep": {
+      "patterns": [
+        "forward[- ]facing step",
+        "forwardStep",
+        "forward[- ]step"
+      ],
+      "tutorial_dir": "primary/forwardStep",
+      "tutorial_case_id": "compressible/None/rhoCentralFoam/forwardStep"
+    },
+    "obliqueShock": {
+      "patterns": [
+        "oblique shock",
+        "obliqueShock",
+        "oblique[- ]shock"
+      ],
+      "tutorial_dir": "primary/obliqueShock",
+      "tutorial_case_id": "compressible/None/rhoCentralFoam/obliqueShock"
+    },
+    "pitzDaily": {
+      "patterns": [
+        "pitz ?daily",
+        "backward[- ]facing step",
+        "backward[- ]step"
+      ],
+      "tutorial_dir": "primary/pitzDaily",
+      "tutorial_case_id": "incompressible/RAS/pimpleFoam/pitzDaily"
+    },
+    "shallowWaterWithSquareBump": {
+      "patterns": [
+        "shallow water",
+        "shallowWaterFoam",
+        "square bump"
+      ],
+      "tutorial_dir": "primary/shallowWaterWithSquareBump",
+      "tutorial_case_id": "incompressible/None/shallowWaterFoam/squareBump"
+    },
+    "squareBend": {
+      "patterns": [
+        "square ?bend",
+        "squarebend",
+        "\\brhoSimpleFoam\\b"
+      ],
+      "tutorial_dir": "primary/squareBend",
+      "tutorial_case_id": "compressible/None/rhoSimpleFoam/squareBend"
+    },
+    "wedge": {
+      "patterns": [
+        "flow .*wedge",
+        "wedge simulation",
+        "supersonic wedge",
+        "\\brhoCentralFoam\\b.*\\bwedge\\b"
+      ],
+      "tutorial_dir": "primary/wedge",
+      "tutorial_case_id": "compressible/None/rhoCentralFoam/wedge15Ma5"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "generation_api_key": "REPLACE_WITH_YOUR_GENERATION_KEY",
+  "theta": {
+    "base_url": "https://embedding.example.com/v1",
+    "api_key": "REPLACE_WITH_YOUR_EMBEDDING_KEY"
+  },
+  "generation_routes": {
+    "models": {
+      "qwen3.8-max": {
+        "model": "YOUR_PROVIDER_MODEL_ID",
+        "base_url": "https://generation.example.com/v1",
+        "key_name": "generation_api_key"
+      },
+      "glm-5.3": {
+        "model": "YOUR_PROVIDER_MODEL_ID",
+        "base_url": "https://generation.example.com/v1",
+        "key_name": "generation_api_key"
+      },
+      "DeepSeek-V4.1-Flash-1017": {
+        "model": "YOUR_PROVIDER_MODEL_ID",
+        "base_url": "https://generation.example.com/v1",
+        "key_name": "generation_api_key"
+      }
+    }
+  },
+  "evaluation": {
+    "model": "YOUR_EVALUATION_MODEL_ID",
+    "base_url": "https://evaluation.example.com/v1",
+    "api_key": "REPLACE_WITH_YOUR_EVALUATION_KEY"
+  }
+}

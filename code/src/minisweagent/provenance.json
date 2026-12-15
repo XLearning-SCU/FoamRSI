@@ -1,0 +1,16 @@
+{
+  "source": "release_0907/harness/minisweagent",
+  "files_sha256": {
+    "__init__.py": "360954fc8bda4e8c328b68042232b5d9535895f66c97e4db78698b31b71fbdac",
+    "exceptions.py": "e6c0798418f6ed8d0975d88bf437be3a22758b4a543e80ded6e807c2f9abce27",
+    "agents/__init__.py": "b194e45bba368683f1c6a2d7e7b7d913997eaebefcc433f08cbf3549c3605139",
+    "agents/default.py": "00426638a9c7af245581467d01b9dd4cdcc694ae2cbe29a1e9aa48f89ab77b6f",
+    "utils/__init__.py": "c93f9adc0f4dd2b6d350001c99c2c1dd5b1938da94b2c2a4dc07913ec7eec881",
+    "utils/serialize.py": "9854a8b0be5349d85354836b79f0b99805dabcabab1691455bede253ca9f8665",
+    "models/__init__.py": "665686e7852e3176e92e9c21eca37bfc7418823fe5a08468cb652dc31dab87df",
+    "models/utils/__init__.py": "c88b54f1b6890549c7d25b096783c815b17547d34fabf1eff22f7635daee0e57",
+    "models/utils/actions_toolcall.py": "9191527f49cbd741512896f56ee963b081edceee4cde21952518fc158acce32b",
+    "environments/__init__.py": "b1bda391650675d6d66538a5e2b201ce53fc465b4dbca49829f6fa60a9fb2d02",
+    "environments/local.py": "dc5865e5ace8c25e481619d78b07964357cf10e44cd1defce4b7346ae8dc31c1"
+  }
+}

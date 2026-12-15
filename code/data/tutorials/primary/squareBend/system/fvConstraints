@@ -1,0 +1,16 @@
+FoamFile
+{
+    format      ascii;
+    class       dictionary;
+    object      fvConstraints;
+}
+
+
+limitp
+{
+    type       limitPressure;
+
+    minFactor  0.1;
+    maxFactor  2;
+}
+

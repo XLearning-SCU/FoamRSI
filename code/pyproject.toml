@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "foam-rsi"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["openai", "httpx", "tiktoken", "numpy", "scikit-learn", "networkx", "Jinja2", "pydantic>=2", "jsonschema"]
+[project.optional-dependencies]
+score = ["pyvista", "scipy"]
+[project.scripts]
+foam-rsi = "rsi.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.setuptools.package-data]
+minisweagent = ["LICENSE.md", "provenance.json"]

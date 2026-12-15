@@ -1,0 +1,64 @@
+"""The bash tool schema, tool-call parser, and observation prompt renderer."""
+
+import json
+import time
+
+from jinja2 import StrictUndefined, Template
+
+from minisweagent.exceptions import FormatError
+
+BASH_TOOL = {
+    "type": "function",
+    "function": {
+        "name": "bash",
+        "description": "Execute a bash command",
+        "parameters": {"type": "object", "properties": {
+            "command": {"type": "string", "description": "The bash command to execute"}},
+            "required": ["command"]},
+    },
+}
+
+
+def parse_toolcall_actions(tool_calls: list, *, format_error_template: str, template_kwargs=None) -> list[dict]:
+    template_kwargs = template_kwargs or {}
+    if not tool_calls:
+        raise FormatError({"role": "user", "content": Template(format_error_template,
+            undefined=StrictUndefined).render(error="No tool calls found in the response. Every response MUST include at least one tool call.",
+                actions=[], has_tool_calls=False, **template_kwargs), "extra": {"interrupt_type": "FormatError"}})
+    actions = []
+    for tool_call in tool_calls:
+        error_msg, args = "", {}
+        try:
+            args = json.loads(tool_call.function.arguments)
+        except Exception as error:
+            error_msg = f"Error parsing tool call arguments: {error}."
+        if tool_call.function.name != "bash":
+            error_msg += f"Unknown tool '{tool_call.function.name}'."
+        if not isinstance(args, dict) or "command" not in args:
+            error_msg += "Missing 'command' argument in bash tool call."
+        if error_msg:
+            raise FormatError({"role": "user", "content": Template(format_error_template,
+                undefined=StrictUndefined).render(actions=[], error=error_msg.strip(), has_tool_calls=True,
+                    **template_kwargs), "extra": {"interrupt_type": "FormatError"}})
+        actions.append({"command": args["command"], "tool_call_id": tool_call.id})
+    return actions
+
+
+def format_toolcall_observation_messages(*, actions: list[dict], outputs: list[dict],
+        observation_template: str, template_vars=None, multimodal_regex: str = "") -> list[dict]:
+    del multimodal_regex  # FoamBench trajectories are text-only.
+    not_executed = {"output": "", "returncode": -1, "exception_info": "action was not executed"}
+    padded_outputs = outputs + [not_executed] * (len(actions) - len(outputs))
+    results = []
+    for action, output in zip(actions, padded_outputs):
+        message = {"content": Template(observation_template, undefined=StrictUndefined).render(
+            output=output, **(template_vars or {})), "extra": {"raw_output": output.get("output", ""),
+            "returncode": output.get("returncode"), "timestamp": time.time(),
+            "exception_info": output.get("exception_info"), **output.get("extra", {})}}
+        if "tool_call_id" in action:
+            message.update(tool_call_id=action["tool_call_id"], role="tool")
+        else:
+            message["role"] = "user"
+        results.append(message)
+    return results
+

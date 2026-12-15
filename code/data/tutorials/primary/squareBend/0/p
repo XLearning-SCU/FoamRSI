@@ -1,0 +1,45 @@
+FoamFile
+{
+    format      ascii;
+    class       volScalarField;
+    object      p;
+}
+
+
+dimensions      [1 -1 -2 0 0 0 0];
+
+internalField   uniform 110000;
+
+boundaryField
+{
+    walls
+    {
+        type            zeroGradient;
+    }
+    inlet
+    {
+        type            zeroGradient;
+        
+        refValue        uniform 110000;
+        refGradient     uniform 0;
+        valueFraction   uniform 0.3;
+    }
+    outlet
+    {
+        type            fixedValue;
+        value           uniform 110000;
+
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    }
+}
+
+

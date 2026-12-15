@@ -1,0 +1,4 @@
+Environment: Foundation OpenFOAM v10.
+Reference cases: /cases.
+Build and run the requested simulation in /workspace/task/case.
+Keep an executable Allrun, mesh and solver logs, and the final mesh and fields.

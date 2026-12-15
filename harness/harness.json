@@ -1,0 +1,14 @@
+{
+  "schema": "foamrsi-evaluation-harness-v1",
+  "method": "foamrsi",
+  "iteration": 4,
+  "policy": "policy",
+  "policy_hash": "18e088fb056c2d3cda7c4abdd96357c31549abe19c279a52868f1aadd4f7e86f",
+  "runtime": "../code",
+  "runtime_hash": "2fd5100e2a9551992cdf6583d8b0e3ec6b9e2df5b7017e729a9fe37bb0b65a25",
+  "config_hash": "d136d6ee9baf6e06b736ea1113cdd2f0139d41bfbe659e5274fd222efc1d94d9",
+  "entry_sha256": "1ca58fe5cded29ed8d4e37ae977a1fbe4cb046100ad09ab995cb5e1f912a4022",
+  "parent_policy_hash": "8b48373b88f4f946110d9377ae8ada140b053751953fd94c509e62b53fd6c773",
+  "agent_sha256": "e5b10dbf7bb42e6d518ccc947db7074ee6e14e28c0639f3498ae5102a94c713e",
+  "solve_sha256": "1574ce25d4d19d957130f82ecce73b36244b377dee1381e7a93d8380c09a0351"
+}
