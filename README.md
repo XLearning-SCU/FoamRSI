@@ -5,16 +5,10 @@
 </p>
 
 <p align="center">
-  Haobin Li · Zhichao Huang · Liang Jiang · Zhenyu Huang · Mouxing Yang · Xi Peng
-</p>
-
-<p align="center">
   <a href="https://arxiv.org/abs/2612.23954"><img src="https://img.shields.io/badge/arXiv-2612.23954-b31b1b.svg" alt="arXiv: 2612.23954"></a>
   <a href="code/prepare.md"><img src="https://img.shields.io/badge/Setup-Preparation_Guide-2563eb.svg" alt="Preparation guide"></a>
   <a href="harness/"><img src="https://img.shields.io/badge/Harness-Skills_and_Tools-f4c430.svg" alt="Skills and tools"></a>
 </p>
-
-Official implementation of **FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM**.
 
 ## 🔍 Overview
 
