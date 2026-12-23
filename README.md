@@ -63,3 +63,16 @@ The initial harness and its four updates appear under `code/results/rsi/current/
 The bundled mini-SWE-agent retains its [MIT license](code/src/minisweagent/LICENSE.md) and [source records](code/src/minisweagent/provenance.json).
 
 FoamBench tasks, reference cases and OpenFOAM tutorials retain their upstream terms. Docker images, model services and Claude Code are obtained separately under their providers' terms. This release grants no additional project license.
+
+## 📖 Citation
+
+If you find FoamRSI useful, please cite our [paper](https://arxiv.org/abs/2612.23954).
+
+```bibtex
+@article{li2026foamrsi,
+  title={FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM},
+  author={Haobin Li and Zhichao Huang and Liang Jiang and Zhenyu Huang and Mouxing Yang and Xi Peng},
+  journal={arXiv preprint arXiv:2612.23954},
+  year={2026}
+}
+```
